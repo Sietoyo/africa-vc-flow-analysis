@@ -1,0 +1,32 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files
+*.xlsx
+*.xls
+*.tmp
+
+# Local secrets
+.env
+
+# Tableau temp/output
+*.twb~
+*.twbr
+
+# Logs
+*.log
